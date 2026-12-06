@@ -13,7 +13,17 @@ Works with domains on Windows Server 2012 R2 and newer.
 ## Supported systems
 Ubuntu · Debian · Linux Mint · Fedora · Red Hat · Rocky · openSUSE · Arch · Manjaro
 
-![Rabita Setup: finding the organization](docs/screenshots/2-your-organization.png)
+## Screenshots — the Rabita Setup wizard
+
+| 1. Welcome | 2. Your organization |
+|---|---|
+| ![Welcome](docs/screenshots/1-welcome.png) | ![Finding the organization](docs/screenshots/2-your-organization.png) |
+| **3. IT admin sign-in** | **4. Choose options** |
+| ![IT admin sign-in](docs/screenshots/3-it-admin-sign-in.png) | ![Choose options](docs/screenshots/4-choose-options.png) |
+| **5. Setting up** | **6. Finish** |
+| ![Setting up](docs/screenshots/5-setting-up.png) | ![Finish](docs/screenshots/6-finish.png) |
+| **7. Joined, but not finished** | **8. Not supported** |
+| ![Joined but not finished](docs/screenshots/7-joined-but-not-finished.png) | ![Not supported](docs/screenshots/8-not-supported.png) |
 
 ## Install
 
@@ -32,6 +42,12 @@ for how each milestone is tested in the lab.
 
 ## How it works
 Rabita is a wizard and a small set of background services built on trusted open-source tools — SSSD, realmd, Kerberos, cifs-utils and CUPS. It doesn't replace your login screen; it teaches your system to recognise your organization's accounts. Every change it makes can be undone with **Leave domain**.
+
+## Documentation
+
+- **User guide:** [docs/Rabita-User-Guide.pdf](docs/Rabita-User-Guide.pdf)
+- **IT admin guide:** [docs/Rabita-Admin-Guide.pdf](docs/Rabita-Admin-Guide.pdf) — deployment, domain requirements and troubleshooting for the admins who run it.
+- Developer docs: [docs/architecture.md](docs/architecture.md) · [docs/dbus-api.md](docs/dbus-api.md) · [docs/testing.md](docs/testing.md)
 
 ## Building from source
 
