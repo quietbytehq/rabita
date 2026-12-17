@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: GUI build libraries
         run: sudo apt-get update -q && sudo apt-get install -y -q $GUI_BUILD_DEPS
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -51,7 +51,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: GUI build libraries
         run: sudo apt-get update -q && sudo apt-get install -y -q $GUI_BUILD_DEPS dbus
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -82,7 +82,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: GUI build libraries
         run: sudo apt-get update -q && sudo apt-get install -y -q $GUI_BUILD_DEPS
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -106,7 +106,7 @@ jobs:
           apt-get update -q
           apt-get install -y -q --no-install-recommends ca-certificates curl git build-essential pkg-config dpkg-dev file xz-utils $GUI_BUILD_DEPS
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - uses: dtolnay/rust-toolchain@stable
