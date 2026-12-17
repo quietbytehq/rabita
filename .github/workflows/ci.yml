@@ -125,7 +125,7 @@ jobs:
           test -f /usr/share/dbus-1/system.d/org.quietbyte.Rabita1.conf
           rabitactl --version
           apt-get remove -y -q rabita
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: rabita-deb
           path: target/deb/*.deb
