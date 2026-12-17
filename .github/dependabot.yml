@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 # Dependabot: weekly dependency update PRs + security update PRs.
 # Added 2026-12-17 under QuietByte's stewardship mandate so vulnerable
 # or outdated dependencies surface instead of sitting unnoticed.
