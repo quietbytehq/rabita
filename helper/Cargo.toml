@@ -27,7 +27,7 @@ path = "src/bin/rabitactl.rs"
 [dependencies]
 rabita-backends = { path = "../backends" }
 zbus = { version = "5", default-features = false, features = ["tokio"] }
-zbus_polkit = "5"
+zbus_polkit = "7"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "signal"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
