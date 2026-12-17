@@ -21,7 +21,7 @@ jobs:
     name: Format, clippy, licence headers
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: GUI build libraries
         run: sudo apt-get update -q && sudo apt-get install -y -q $GUI_BUILD_DEPS
       - uses: actions/setup-node@v4
@@ -48,7 +48,7 @@ jobs:
     name: Build and test
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: GUI build libraries
         run: sudo apt-get update -q && sudo apt-get install -y -q $GUI_BUILD_DEPS dbus
       - uses: actions/setup-node@v4
@@ -79,7 +79,7 @@ jobs:
     name: Minimum supported Rust (1.90)
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: GUI build libraries
         run: sudo apt-get update -q && sudo apt-get install -y -q $GUI_BUILD_DEPS
       - uses: actions/setup-node@v4
@@ -105,7 +105,7 @@ jobs:
         run: |
           apt-get update -q
           apt-get install -y -q --no-install-recommends ca-certificates curl git build-essential pkg-config dpkg-dev file xz-utils $GUI_BUILD_DEPS
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: 22
